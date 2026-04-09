@@ -1,0 +1,3 @@
+Book: 1|Test Book|Author|2020|True
+Book: 001|sharmlock|shanks|1994|False
+Book: 1208|||1997|False
