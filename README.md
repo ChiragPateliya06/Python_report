@@ -26,7 +26,7 @@ library_system/
 
     Installation
 1. Clone the Repository
-git clone https://github.com/ChiragPateliya06/python.git
+git clone https://github.com/ChiragPateliya06/Python_report.git
 cd library-management-system
 
 2. Ensure Python 3 is Installed
